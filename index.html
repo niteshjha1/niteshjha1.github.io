@@ -1,87 +1,728 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <meta name="description" content="Best Relaible Uninturrupted Power System">
-	  <meta name="keywords" content="Industrial UPS, MPS, Power Supply, Batteries, Solar Pannels, Servo stablizers, maitri power solutions">
-  	<meta name="author" content="Brad Traversy">
-    <title>Maitri Power Solutions | Welcome</title>
-    <link rel="stylesheet" href="./css/style.css">
-  </head>
-  <body>
-    <header>
-      <div class="container">
-        <div id="branding">
-          <h1><span class="highlight">Maitri</span> Power Solutions</h1>
-        </div>
-        <nav role="website">
-          <ul>
-            <li class="current"><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="services.html">Services</a></li>
-			<li><a href="contact.html">Contact Us</a></li>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitesh Kumar Jha — Senior Android Engineer (Kotlin, Jetpack Compose, AOSP &amp; POS)</title>
+  <meta name="description" content="Portfolio of Nitesh Kumar Jha, Senior Android Engineer in France with 7+ years delivering Android apps, AOSP system engineering, Android TV, and enterprise POS systems for HONOR, Bouygues Telecom, HBO, and Fiducial.">
+  <meta name="author" content="Nitesh Kumar Jha">
+  <meta name="keywords" content="Nitesh Kumar Jha, Nitesh Jha, Senior Android Engineer, Kotlin, Jetpack Compose, AOSP, Android TV, Enterprise POS, Marseille, Paris, France, EPITA">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nitesh Kumar Jha — Senior Android Engineer">
+  <meta property="og:description" content="7+ years building high-performance Android applications, AOSP system experiences, Android TV, and hardware-connected enterprise POS platforms.">
+  <meta property="og:image" content="assets/nitesh-jha.jpg">
+  <meta property="og:url" content="https://niteshjha1.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161614'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='600' fill='%23F8F7F4'%3ENJ%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('nkj-theme');
+      if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Nitesh Kumar Jha Home">
+        <span class="brand-monogram">Nitesh Kumar Jha</span>
+        <span class="brand-role">/ Android Engineer</span>
+      </a>
+
+      <div class="nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#experience">Experience</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#expertise">Expertise</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
           </ul>
-        </nav>				
-      </div>
-    </header>
+        </nav>
 
-    <section id="showcase">
-      <div class="container">
-        <h1>Affordable Reliable Industrial UPS</h1>
-        <p>Uninterrupted Power Supply, Servo Stabilizers, Power Conditioning Units, Charger and Controllers, 
-		Street Solar Lights, Home Inverter and Batteries, Isolation Transformers, High Power Rectifiers, DC to AC Converters, AC Voltage Stabilizers.</p>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Toggle light/dark theme">
+            <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+
+          <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="17" x2="21" y2="17"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">Marseille, France · Senior Android Engineer</p>
+          <h1 class="hero-title">Engineering Android systems that bridge software and hardware.</h1>
+          <p class="hero-lead">
+            I am <strong>Nitesh Kumar Jha</strong>, an Android engineer with <strong>7+ years of specialized Android experience</strong> (10 years in software engineering) across enterprise POS, AOSP R&amp;D, Android TV, and telecom set-top boxes for global brands including <strong>HONOR</strong>, <strong>Bouygues Telecom</strong>, <strong>HBO</strong>, and <strong>Fiducial</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a id="hero-contact-cta" href="#contact" class="btn btn-primary">
+              Get in Touch
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <button id="print-cv-btn" type="button" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"/>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                <rect x="6" y="14" width="12" height="8"/>
+              </svg>
+              Print / Save CV
+            </button>
+          </div>
+
+          <div class="hero-links">
+            <a class="inline-link" href="https://www.linkedin.com/in/niteshkumarjha/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a class="inline-link" href="https://github.com/niteshjha1" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub (@niteshjha1)
+            </a>
+            <a class="inline-link" href="mailto:niteshjha1@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              niteshjha1@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <figure class="portrait-frame">
+          <div class="portrait-img-wrap">
+            <img class="portrait-img" src="assets/nitesh-jha.jpg" alt="Portrait of Nitesh Kumar Jha" width="640" height="640">
+          </div>
+          <figcaption class="portrait-caption">
+            <span>EPITA Paris · M.Sc.</span>
+            <span>FR · EN</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="newsletter">
+    <!-- Impact Strip -->
+    <div class="impact-strip">
+      <div class="container impact-grid">
+        <div class="impact-item reveal">
+          <span class="impact-value">7+ yrs</span>
+          <span class="impact-label">Native Android engineering with Kotlin, Java &amp; Jetpack Compose</span>
+        </div>
+        <div class="impact-item reveal">
+          <span class="impact-value">100M+</span>
+          <span class="impact-label">Users impacted through HONOR AOSP &amp; system stability engineering</span>
+        </div>
+        <div class="impact-item reveal">
+          <span class="impact-value">4 Domains</span>
+          <span class="impact-label">Enterprise POS, AOSP R&amp;D, Telecom Set-Top Boxes &amp; Android TV</span>
+        </div>
+        <div class="impact-item reveal">
+          <span class="impact-value">10 yrs</span>
+          <span class="impact-label">Total software career spanning engineering, support &amp; QA leadership</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="section">
       <div class="container">
-        <h1>Subscribe To Our Newsletter</h1>
-		
-        <form>
-          <input type="email" placeholder="Enter Email...">
-          <button type="submit" class="button_1">Subscribe</button>
-        </form>
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 · Profile</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              I specialize in building reliable, hardware-aware Android software that performs under real-world enterprise and consumer constraints. Over the past decade, my career has evolved from leading mobile QA for <strong>eBay's Close5</strong> app in India, through earning a <strong>Master in Software Engineering at EPITA Paris</strong>, to shipping production Android systems across France's telecom, media, consumer device, and retail POS sectors.
+            </p>
+            <p>
+              Whether modernizing complex point-of-sale applications with <strong>Kotlin and Jetpack Compose</strong>, integrating <strong>payment terminals, NFC readers, smart cards, and ESC/POS thermal printers</strong>, or diving deep into <strong>AOSP logs and framework internals</strong> to improve OS compatibility for hundreds of millions of smartphones, I focus on clean architecture, methodical debugging, and calm execution.
+            </p>
+            <p>
+              Outside client work, I actively build open-source Android libraries and explore <strong>Kotlin Multiplatform (KMP)</strong> and <strong>on-device machine learning with ONNX Runtime</strong>.
+            </p>
+          </div>
+
+          <aside class="focus-panel reveal" aria-label="Core Engineering Pillars">
+            <h3 class="focus-panel-title">Core Engineering Pillars</h3>
+            <ul class="focus-list">
+              <li>
+                <p class="focus-item-title">Enterprise POS &amp; Hardware Integration</p>
+                <p class="focus-item-desc">Payment terminals, smart cards, NFC readers, ESC/POS thermal printers, USB &amp; TCP/IP device protocols.</p>
+              </li>
+              <li>
+                <p class="focus-item-title">Android OS, AOSP &amp; Multi-Device Stability</p>
+                <p class="focus-item-desc">System app optimization, framework-level debugging, OS upgrades across STB hardware and OEM devices.</p>
+              </li>
+              <li>
+                <p class="focus-item-title">Modern Kotlin &amp; Compose Architecture</p>
+                <p class="focus-item-desc">Jetpack Compose, Coroutines &amp; Flow, modular Clean Architecture, and legacy codebase modernization.</p>
+              </li>
+            </ul>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <section id="boxes">
+    <!-- Experience -->
+    <section id="experience" class="section">
       <div class="container">
-        <div class="box">
-          <img src="./img/logo_solar.png">
-          <h3>Solar Pannels</h3>
-          <p>High quality, branded Solar panels that harness the sun's power to generate electricity provide clean power for homes, communities and businesses, and help cut global carbon emissions.</p>
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02 · Career</p>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-subtitle">A decade of building, debugging, and scaling mobile &amp; embedded Android software across France and India.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter work experience by domain">
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All Roles</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="pos">POS &amp; Mobile</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="systems">AOSP &amp; TV</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="earlier">Earlier Career</button>
+          </div>
         </div>
-        <div class="box">
-          <img src="./img/logo_ups.png">
-          <h3>Industrial UPS</h3>
-          <p>Being leading manufacturer and supplier of Industrial UPS. Range of UPS that we offer include line interactive UPS, single phase UPS, online UPS, three phase UPS, home UPS, static UPS, voltage stabilizers, commercial purpose UPS, and servo stabilizers. These are renowned for less power consumption.</p>
-        </div>
-        <div class="box">
-          <img src="./img/logo_batteries.png">
-          <h3>Batteries</h3>
-          <p>We are dealing in quality range of UPS Battery. These UPS batteries are manufactured using special technology, in which the active material is encapsulated in polyester tubes in order to prevent shedding. These batteries are best suited for running UPS and inverters.</p>
+
+        <div class="timeline" id="experience-list">
+          <!-- Role 1 -->
+          <article class="role-card reveal" data-category="pos">
+            <div class="role-meta">
+              <span class="role-period">Feb 2025 – Present</span>
+              <span class="role-location">Marseille, France</span>
+              <span class="role-domain">Enterprise POS</span>
+            </div>
+            <div>
+              <h3 class="role-title">Android Developer</h3>
+              <p class="role-company">Klanik · Client: Fiducial Informatique (PointEx)</p>
+              <ul class="role-bullets">
+                <li>Designed and implemented core Android features for enterprise Point-of-Sale (POS) applications covering billing, authentication, loyalty programs, user management, and business workflows.</li>
+                <li>Integrated and maintained bidirectional communication with enterprise hardware including payment terminals, smart cards, NFC readers, thermal printers, and USB accessories.</li>
+                <li>Modernized enterprise Android applications using Kotlin, Jetpack Compose, Coroutines, and Clean Architecture best practices.</li>
+                <li>Diagnosed and resolved complex production issues spanning Android framework behavior, hardware communication, networking, concurrency, and multi-device compatibility.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Kotlin</span>
+                <span class="tag">Jetpack Compose</span>
+                <span class="tag">Coroutines</span>
+                <span class="tag">Enterprise POS</span>
+                <span class="tag">NFC &amp; Smart Cards</span>
+                <span class="tag">USB / ESC-POS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="role-card reveal" data-category="systems">
+            <div class="role-meta">
+              <span class="role-period">Jun 2024 – Jan 2025</span>
+              <span class="role-location">France</span>
+              <span class="role-domain">AOSP &amp; R&amp;D</span>
+            </div>
+            <div>
+              <h3 class="role-title">Android Engineer (R&amp;D)</h3>
+              <p class="role-company">HONOR Technologies</p>
+              <ul class="role-bullets">
+                <li>Contributed to Android system apps and AOSP-level features through deep log analysis and OS-level debugging.</li>
+                <li>Investigated and resolved complex system and third-party application compatibility issues, improving performance and stability for 100M+ users worldwide.</li>
+                <li>Acted as an Android OS specialist optimizing device behavior and Google Mobile Services integration.</li>
+                <li>Served as technical liaison between R&amp;D, partner developer teams, and support engineering to drive system usability improvements.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">AOSP</span>
+                <span class="tag">Android Framework</span>
+                <span class="tag">System Debugging</span>
+                <span class="tag">Google Services</span>
+                <span class="tag">Java / Kotlin</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="role-card reveal" data-category="systems">
+            <div class="role-meta">
+              <span class="role-period">Sep 2021 – May 2024</span>
+              <span class="role-location">Paris, France</span>
+              <span class="role-domain">Telecom STB</span>
+            </div>
+            <div>
+              <h3 class="role-title">Android Developer &amp; Software Consultant</h3>
+              <p class="role-company">Bouygues Telecom · via Versusmind</p>
+              <ul class="role-bullets">
+                <li>Continuously enhanced user experiences across 3 production Android TV Set-Top Box (STB) models with distinct hardware profiles and Android API levels.</li>
+                <li>Led device upgrades to newer Android OS versions, ensuring seamless compatibility and adapting codebases to platform API changes.</li>
+                <li>Delivered user-facing features with design and product teams while resolving high-impact crashes and performance bottlenecks.</li>
+                <li>Collaborated daily across internal telecom teams and external hardware/software partners to triage and ship production fixes.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Android TV</span>
+                <span class="tag">Set-Top Box</span>
+                <span class="tag">Kotlin</span>
+                <span class="tag">Java</span>
+                <span class="tag">Gerrit / Git</span>
+                <span class="tag">OS Migration</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="role-card reveal" data-category="systems">
+            <div class="role-meta">
+              <span class="role-period">Jul 2019 – Jul 2020</span>
+              <span class="role-location">Paris, France</span>
+              <span class="role-domain">Media &amp; TV</span>
+            </div>
+            <div>
+              <h3 class="role-title">Android Developer (Android TV)</h3>
+              <p class="role-company">DotScreen · Client: HBO</p>
+              <ul class="role-bullets">
+                <li>Built and refined features for the HBO Android TV streaming application using Java and Kotlin within an Agile Scrum workflow.</li>
+                <li>Implemented TV-first UI layouts, smooth focus animations, and remote-control interactions directly from Zeplin design specs.</li>
+                <li>Partnered with internal and external QA teams to validate cross-device compatibility and deliver sprint priorities via Jira.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Android TV</span>
+                <span class="tag">Kotlin</span>
+                <span class="tag">Java</span>
+                <span class="tag">Animations</span>
+                <span class="tag">Zeplin / Jira</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 5 -->
+          <article class="role-card reveal" data-category="earlier">
+            <div class="role-meta">
+              <span class="role-period">Aug 2017 – Aug 2018</span>
+              <span class="role-location">Noida, India</span>
+              <span class="role-domain">Enterprise SaaS</span>
+            </div>
+            <div>
+              <h3 class="role-title">Application Support Specialist</h3>
+              <p class="role-company">BirchStreet Systems</p>
+              <ul class="role-bullets">
+                <li>Supported corporate eProcurement clients across the USA and Canada, resolving web application and workflow escalations.</li>
+                <li>Executed PL/SQL database queries to analyze transaction records, trace anomalies, and diagnose root causes.</li>
+                <li>Coordinated with implementation and supplier adoption teams to complete client setups on schedule.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">PL/SQL</span>
+                <span class="tag">eProcurement</span>
+                <span class="tag">Troubleshooting</span>
+                <span class="tag">Enterprise Support</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 6 -->
+          <article class="role-card reveal" data-category="earlier">
+            <div class="role-meta">
+              <span class="role-period">Jun 2015 – Aug 2016</span>
+              <span class="role-location">New Delhi, India</span>
+              <span class="role-domain">QA Leadership</span>
+            </div>
+            <div>
+              <h3 class="role-title">Team Lead – QA</h3>
+              <p class="role-company">Xicom Technologies Ltd · Client: eBay (Close5)</p>
+              <ul class="role-bullets">
+                <li>Led and mentored a 14-member QA team upholding quality standards for the Close5 (eBay US) mobile application.</li>
+                <li>Coordinated daily workload allocation, data filtering, mapping verification, and technical escalation directly with the client team.</li>
+                <li>Delivered onboarding training and performance reporting to senior management.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Team Leadership</span>
+                <span class="tag">Mobile QA</span>
+                <span class="tag">eBay Close5</span>
+                <span class="tag">Process Ops</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
-	<div class="ImageHolder">
-	   <div class="socl"><a href= "https://www.facebook.com/maitripowersolutions" target="_blank"> <img src="./img/logo_facebook.png"> </a></div>
-       <div class="socl"><a href= "https://twitter.com/maitripowsol" target="_blank"> <img src="./img/logo_twitter.png"> </a></div>
-       <div class="socl"><a href= "https://www.instagram.com/maitri.power/" target="_blank"> <img src="./img/logo_instagram.png"> </a></div>
-       <div class="socl"><a href= "https://www.youtube.com/channel/UCcYbKipt9peJ9pf2CDB7uFg" target="_blank"> <img src="./img/logo_youtube.png"> </a></div>
-	   <div class="socl"><a href= "https://plus.google.com/u/0/109663188253747289073" target="_blank"> <img src="./img/logo_google-plus.png"> </a></div>
-	   <div class="socl"><a href="intent://send/0123456789#Intent;scheme=smsto;package=com.whatsapp;action=android.intent.action.SENDTO;end" target="_blank"> <img src="./img/logo_whatsapp.png"></a></div>
-	   <div class="socl"><a href= "https://www.linkedin.com/company/maitri-power-solutions" target="_blank"> <img src="./img/logo_linkedin.png"> </a></div>
 
-	   
-    </div> 
+    <!-- Selected Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 · Open Source &amp; Labs</p>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-subtitle">Public repositories exploring Android hardware integration, on-device AI inference, Kotlin Multiplatform, and media apps.</p>
+          </div>
+          <a class="inline-link" href="https://github.com/niteshjha1?tab=repositories" target="_blank" rel="noopener noreferrer">
+            View all repositories on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
 
-    <footer>
-	   
-      
-	  <p> B-8, Gurudwara Road, IP Extension, Patparganj, New Delhi-110092, Delhi</p>
-	  <p> Contact Number :+91-8447243571, +91-8048076848, +91-8587911872</p>
-	  <p>Maitri Power Solutions, Copyright &copy; 2017</p>
-    </footer>
-  </body>
+        <div class="projects-grid">
+          <!-- Featured Project -->
+          <article class="project-card featured reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-kicker">Featured Android Library</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-name">ThermalPrinterConnector</h3>
+              <p class="project-desc">
+                An Android library and Jetpack Compose sample app for seamless ESC/POS thermal printer integration over USB and Network (TCP/IP) sockets. Abstracts away low-level hex commands behind a clean Kotlin "Receipt Builder" DSL, live Compose receipt previewer, monochrome bitmap printing, barcodes, and QR code generation.
+              </p>
+              <div class="tag-row" style="margin-bottom: 18px;">
+                <span class="tag">Kotlin DSL</span>
+                <span class="tag">Jetpack Compose</span>
+                <span class="tag">ESC/POS</span>
+                <span class="tag">USB Bulk Transfer</span>
+                <span class="tag">TCP/IP Sockets</span>
+              </div>
+              <a class="project-link" href="https://github.com/niteshjha1/thermalprinterconnector" target="_blank" rel="noopener noreferrer">
+                Explore repository
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+
+            <div class="code-specimen" aria-label="Receipt Builder DSL architecture preview">
+              <div class="code-specimen-label">
+                <span>ReceiptBuilder.kt</span>
+                <span>ESC/POS Pipeline</span>
+              </div>
+<pre><code><span class="code-kw">val</span> document = ReceiptBuilder()
+  .text(<span class="code-str">"POINTEX STORE"</span>, bold = <span class="code-kw">true</span>)
+  .qrCode(<span class="code-str">"https://niteshkumarjha.com"</span>)
+  .barcode(<span class="code-str">"33766100889"</span>)
+  .feed(lines = 3)
+  .build()
+
+printerManager.print(
+  document  = document,
+  transport = UsbOrSocketTransport
+)</code></pre>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-kicker">On-Device ML · Android</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-name">MiniAI Android &amp; PyTorch Pipeline</h3>
+              <p class="project-desc">
+                End-to-end on-device AI workflow pairing a Kotlin &amp; Jetpack Compose Android application (ONNX Runtime, Material 3, Room, Navigation Compose) with a companion Python PyTorch-to-ONNX training and export pipeline.
+              </p>
+            </div>
+            <div>
+              <div class="tag-row" style="margin-bottom: 14px;">
+                <span class="tag">Kotlin</span>
+                <span class="tag">ONNX Runtime</span>
+                <span class="tag">Compose &amp; Room</span>
+                <span class="tag">PyTorch</span>
+              </div>
+              <div style="display: flex; gap: 18px; flex-wrap: wrap;">
+                <a class="project-link" href="https://github.com/niteshjha1/miniAi-android" target="_blank" rel="noopener noreferrer">
+                  Android App
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+                <a class="project-link" href="https://github.com/niteshjha1/calculator-agent" target="_blank" rel="noopener noreferrer">
+                  ML Training Repo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-kicker">Cross-Platform</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-name">PocketExpense-KMP</h3>
+              <p class="project-desc">
+                Personal finance and expense tracking architecture built with Kotlin Multiplatform (KMP), exploring shared domain logic, state management, and cross-platform UI patterns beyond pure Android.
+              </p>
+            </div>
+            <div>
+              <div class="tag-row" style="margin-bottom: 14px;">
+                <span class="tag">Kotlin Multiplatform</span>
+                <span class="tag">Shared Logic</span>
+                <span class="tag">Mobile Architecture</span>
+              </div>
+              <a class="project-link" href="https://github.com/niteshjha1/PocketExpense-KMP" target="_blank" rel="noopener noreferrer">
+                Explore repository
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-kicker">Media &amp; Video</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-name">Travellatra</h3>
+              <p class="project-desc">
+                Short-form vertical video discovery Android application crafted in Kotlin, focusing on smooth playback transitions, responsive gesture handling, and engaging mobile media feeds.
+              </p>
+            </div>
+            <div>
+              <div class="tag-row" style="margin-bottom: 14px;">
+                <span class="tag">Kotlin</span>
+                <span class="tag">Android Media</span>
+                <span class="tag">Video Feed</span>
+              </div>
+              <a class="project-link" href="https://github.com/niteshjha1/travellatra" target="_blank" rel="noopener noreferrer">
+                Explore repository
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-kicker">Networking &amp; Imaging</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-name">FlickrImageSearch</h3>
+              <p class="project-desc">
+                Clean Kotlin Android application powered by the Flickr REST API, Retrofit, and Glide — enabling keyword photo exploration with seamless local device gallery persistence.
+              </p>
+            </div>
+            <div>
+              <div class="tag-row" style="margin-bottom: 14px;">
+                <span class="tag">Kotlin</span>
+                <span class="tag">Retrofit</span>
+                <span class="tag">Glide</span>
+                <span class="tag">REST API</span>
+              </div>
+              <a class="project-link" href="https://github.com/niteshjha1/FlickrImageSearch" target="_blank" rel="noopener noreferrer">
+                Explore repository
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise & Education -->
+    <section id="expertise" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">04 · Capabilities &amp; Background</p>
+            <h2 class="section-title">Expertise &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="skills-edu-grid">
+          <div class="skill-groups reveal">
+            <div class="skill-group">
+              <h3 class="skill-group-title">Android &amp; Mobile Development</h3>
+              <div class="skill-tags">
+                <span class="skill-pill">Kotlin</span>
+                <span class="skill-pill">Java</span>
+                <span class="skill-pill">Jetpack Compose</span>
+                <span class="skill-pill">Android SDK</span>
+                <span class="skill-pill">Coroutines &amp; Flow</span>
+                <span class="skill-pill">Material 3</span>
+                <span class="skill-pill">Room Persistence</span>
+                <span class="skill-pill">Retrofit &amp; REST APIs</span>
+                <span class="skill-pill">Kotlin Multiplatform (KMP)</span>
+                <span class="skill-pill">ONNX Runtime</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Systems, TV &amp; Enterprise Hardware</h3>
+              <div class="skill-tags">
+                <span class="skill-pill">AOSP</span>
+                <span class="skill-pill">Android TV / STB</span>
+                <span class="skill-pill">Enterprise POS</span>
+                <span class="skill-pill">Payment Terminals</span>
+                <span class="skill-pill">NFC &amp; Smart Cards</span>
+                <span class="skill-pill">ESC/POS Thermal Printers</span>
+                <span class="skill-pill">USB / Bluetooth / Ethernet</span>
+                <span class="skill-pill">System-Level Debugging</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Architecture, DevOps &amp; Tooling</h3>
+              <div class="skill-tags">
+                <span class="skill-pill">Clean Architecture</span>
+                <span class="skill-pill">MVVM</span>
+                <span class="skill-pill">Dagger / Hilt</span>
+                <span class="skill-pill">Git &amp; Gerrit</span>
+                <span class="skill-pill">Docker</span>
+                <span class="skill-pill">Jenkins</span>
+                <span class="skill-pill">Firebase</span>
+                <span class="skill-pill">Linux &amp; Scripting</span>
+                <span class="skill-pill">SQL / MySQL / PL-SQL</span>
+                <span class="skill-pill">Jira &amp; Agile</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-column reveal">
+            <div class="edu-block">
+              <h3 class="edu-block-title">Education</h3>
+              <div class="edu-item">
+                <p class="edu-year">2018 – 2020</p>
+                <p class="edu-degree">Master in Software Engineering</p>
+                <p class="edu-school">EPITA · School of Engineering &amp; Computer Science, Paris, France</p>
+              </div>
+              <div class="edu-item">
+                <p class="edu-year">2010 – 2014</p>
+                <p class="edu-degree">Bachelor of Technology (B.Tech)</p>
+                <p class="edu-school">Sharda University, Greater Noida, India</p>
+              </div>
+            </div>
+
+            <div class="edu-block">
+              <h3 class="edu-block-title">Languages</h3>
+              <div class="lang-list">
+                <div class="lang-row">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Fluent / Professional</span>
+                </div>
+                <div class="lang-row">
+                  <span class="lang-name">French</span>
+                  <span class="lang-level">Advanced / Working</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <p class="section-kicker">05 · Contact</p>
+            <h2 class="contact-title">Let's build something dependable.</h2>
+            <p class="contact-desc">
+              Based in Marseille, France and experienced working with international teams across Europe and North America. Reach out for senior Android engineering roles, AOSP/POS consulting, or technical collaborations.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a id="contact-email-btn" href="mailto:niteshjha1@gmail.com" class="btn btn-primary">Send an Email</a>
+              <button id="copy-email-btn" type="button" class="btn btn-secondary copy-btn">
+                Copy Email Address
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-channels">
+            <a class="channel-row" href="mailto:niteshjha1@gmail.com">
+              <div class="channel-meta">
+                <span class="channel-label">Email</span>
+                <span class="channel-value">niteshjha1@gmail.com</span>
+              </div>
+              <span id="copy-status" class="copy-feedback" aria-live="polite"></span>
+            </a>
+
+            <a class="channel-row" href="https://www.linkedin.com/in/niteshkumarjha/" target="_blank" rel="noopener noreferrer">
+              <div class="channel-meta">
+                <span class="channel-label">LinkedIn</span>
+                <span class="channel-value">linkedin.com/in/niteshkumarjha</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+
+            <a class="channel-row" href="https://github.com/niteshjha1" target="_blank" rel="noopener noreferrer">
+              <div class="channel-meta">
+                <span class="channel-label">GitHub</span>
+                <span class="channel-value">github.com/niteshjha1</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+
+            <div class="channel-row">
+              <div class="channel-meta">
+                <span class="channel-label">Location</span>
+                <span class="channel-value">Marseille, France · Open to Europe / Remote</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Nitesh Kumar Jha. Hosted on GitHub Pages.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/niteshkumarjha/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/niteshjha1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://twitter.com/niteshjha1" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
